@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Digital Gaming-321 | 3D Immersive Gaming Hub</title>
+    <link rel="icon" type="image/x-icon" href="logo.jpg">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <!-- 3D Canvas Background -->
+    <canvas id="bgCanvas"></canvas>
+    
+    <!-- Glitch Overlay Effect -->
+    <div class="glitch-overlay"></div>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="nav-container">
+            <div class="brand">
+                <img src="logo.jpg" alt="Digital Gaming Logo" class="nav-logo" onerror="this.src='https://placehold.co/200x200?text=DG321'">
+                <span class="logo-text neon-text">DIGITAL GAMING-321</span>
+            </div>
+            <a href="https://www.youtube.com/@DIGITALGAMING-321" class="sub-btn" target="_blank">
+                <i class="fab fa-youtube"></i> SUBSCRIBE
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section with 3D Parallax -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="hero-logo-container">
+                <img src="logo.jpg" alt="Samriddha Logo" class="hero-logo" onerror="this.src='https://placehold.co/300x300?text=SAMRIDDHA'">
+                <div class="glow-ring"></div>
+            </div>
+            <h1 class="glitch-text" data-text="SAMRIDDHA">SAMRIDDHA</h1>
+            <p class="hero-tagline">High-Quality Mobile Gaming & Pro Tips</p>
+            <div class="hero-stats">
+                <span><i class="fas fa-trophy"></i> 50K+ Subs</span>
+                <span><i class="fas fa-gamepad"></i> 200+ Videos</span>
+                <span><i class="fas fa-fire"></i> Pro Tips Daily</span>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>SCROLL</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- About Section with 3D Card -->
+        <section class="about-section">
+            <div class="about-card tilt-3d">
+                <div class="card-header">
+                    <i class="fas fa-microphone-alt"></i>
+                    <h2>About the Channel</h2>
+                </div>
+                <p>Samriddha here, and <strong class="highlight">Digital Gaming-321</strong> is your ultimate destination for high-quality mobile gaming content featuring exciting gameplay from popular games like <strong>Dream League Soccer 25, Real Cricket 20, Real Cricket 24, Dream Cricket 25, Minecraft, and Sachin Saga Cricket.</strong></p>
+                <p>I focus on delivering smooth, realistic gameplay along with <strong class="highlight">pro-level tips and tricks</strong> to help you improve your skills. With high-quality editing, engaging background music, and regular uploads, every video is designed to both entertain and provide real value to gaming lovers.</p>
+                <p>Whether you want to learn new strategies or simply enjoy immersive gameplay, this channel has something for you. <strong>Let's level up together!</strong></p>
+                <div class="signature">— Samriddha</div>
+            </div>
+        </section>
+
+        <!-- Game Gallery with 3D Flip Cards -->
+        <section class="gallery-section">
+            <h2 class="section-title">
+                <i class="fas fa-cubes"></i> Game Gallery
+                <div class="title-glow"></div>
+            </h2>
+            <div class="game-grid">
+                <div class="game-card-3d">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <img src="rc.jpg" alt="Real Cricket" onerror="this.src='https://placehold.co/400x300?text=REAL+CRICKET'">
+                            <h3>Real Cricket Series</h3>
+                        </div>
+                        <div class="card-back">
+                            <i class="fas fa-cricket-bat-ball"></i>
+                            <h3>Real Cricket 20/24</h3>
+                            <p>Ultimate cricket simulation with realistic physics</p>
+                            <span class="badge">Pro Tips Available</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="game-card-3d">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <img src="dls.jpg" alt="DLS 25" onerror="this.src='https://placehold.co/400x300?text=DLS+25'">
+                            <h3>Dream League Soccer 25</h3>
+                        </div>
+                        <div class="card-back">
+                            <i class="fas fa-futbol"></i>
+                            <h3>Dream League Soccer 25</h3>
+                            <p>Build your dream team & dominate the league</p>
+                            <span class="badge">Tactics & Tricks</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="game-card-3d">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <img src="mc.jpg" alt="Minecraft" onerror="this.src='https://placehold.co/400x300?text=MINECRAFT'">
+                            <h3>Minecraft</h3>
+                        </div>
+                        <div class="card-back">
+                            <i class="fab fa-pagelines"></i>
+                            <h3>Minecraft Adventures</h3>
+                            <p>Creative builds & survival tips</p>
+                            <span class="badge">Epic Builds</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="game-card-3d">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <img src="sachin.jpg" alt="Sachin Saga" onerror="this.src='https://placehold.co/400x300?text=SACHIN+SAGA'">
+                            <h3>Sachin Saga Pro</h3>
+                        </div>
+                        <div class="card-back">
+                            <i class="fas fa-crown"></i>
+                            <h3>Sachin Saga Cricket</h3>
+                            <p>Relive the legend's greatest moments</p>
+                            <span class="badge">Masterclass</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pro Stats Section (from screenshots) -->
+        <section class="stats-section">
+            <div class="stats-container">
+                <div class="stat-card" data-tilt>
+                    <i class="fas fa-chart-simple"></i>
+                    <div class="stat-number">947</div>
+                    <div class="stat-label">Total Sixes</div>
+                    <div class="stat-bar"><div style="width: 85%"></div></div>
+                </div>
+                <div class="stat-card" data-tilt>
+                    <i class="fas fa-clock"></i>
+                    <div class="stat-number">19</div>
+                    <div class="stat-label">Fastest 100 (Balls)</div>
+                    <div class="stat-bar"><div style="width: 95%"></div></div>
+                </div>
+                <div class="stat-card" data-tilt>
+                    <i class="fas fa-chart-line"></i>
+                    <div class="stat-number">121.22m</div>
+                    <div class="stat-label">Longest Six</div>
+                    <div class="stat-bar"><div style="width: 78%"></div></div>
+                </div>
+                <div class="stat-card" data-tilt>
+                    <i class="fas fa-trophy"></i>
+                    <div class="stat-number">16</div>
+                    <div class="stat-label">Hundreds</div>
+                    <div class="stat-bar"><div style="width: 70%"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Video / CTA Section -->
+        <section class="cta-section">
+            <div class="cta-content">
+                <h3>Ready to Level Up Your Game?</h3>
+                <p>Subscribe now for weekly pro tips, tutorials, and exclusive gameplay!</p>
+                <a href="https://www.youtube.com/@DIGITALGAMING-321" class="cta-btn" target="_blank">
+                    <i class="fab fa-youtube"></i> Subscribe on YouTube
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="logo.jpg" alt="Digital Gaming-321" class="footer-logo-img" onerror="this.src='https://placehold.co/100x100'">
+                <span>Digital Gaming-321</span>
+            </div>
+            <div class="footer-links">
+                <h4>Connect With Me</h4>
+                <div class="social-links">
+                    <a href="https://www.youtube.com/@DIGITALGAMING-321" target="_blank"><i class="fab fa-youtube"></i> YouTube</a>
+                    <a href="mailto:biswasmonalisa373@gmail.com"><i class="fas fa-envelope"></i> Email</a>
+                    <a href="#"><i class="fab fa-discord"></i> Discord</a>
+                    <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                </div>
+            </div>
+            <div class="footer-contact">
+                <p><i class="fas fa-envelope"></i> biswasmonalisa373@gmail.com</p>
+                <p><i class="fab fa-youtube"></i> @DIGITALGAMING-321</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <hr>
+            <p>© 2026 Digital Gaming-321. All Rights Reserved. | Designed with <i class="fas fa-heart"></i> for Gamers</p>
+        </div>
+    </footer>
+
+    <!-- Three.js Library for 3D Background -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.128.0/build/three.module.js"
+            }
+        }
+    </script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
